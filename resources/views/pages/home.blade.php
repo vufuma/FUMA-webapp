@@ -28,6 +28,11 @@
 		<strong style="font-size: large;">Announcements</strong><br>
 
 		<div class="alert alert-info">
+			<strong>December 3 2026: </strong>
+			<p> Due to maintenance by our institution's IT department, FUMA will be unavailable starting from Tuesday, December 8, 2026. We do not have an exact time for when services will be restored. Please make sure to download your results and plots from your FUMA jobs before this date if needed.</p>
+		</div>
+
+		<div>
 			<strong>September 14 2026: </strong>
 			<p> FUMA has been updated to version 2.2.0. In this update, FUMA Cell Type module is updated with additional gene ranking metrics. Check <a href="{{ Config::get('app.subdir') }}/wiki#celltype">the Cell Type wiki page</a> for an overview.</p>
 		</div>
